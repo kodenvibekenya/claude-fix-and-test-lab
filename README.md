@@ -60,3 +60,19 @@ Finally ask for a read-only skeptical diff review, and inspect the diff yourself
 - [ ] All tests pass using `npm test`.
 - [ ] The patch is limited to the approved function and test assertion.
 - [ ] No expectation was weakened and no dependency/network/destructive action was used.
+
+<!-- mastery-kit:start -->
+## How to know you nailed it
+
+[![Mastery checks](https://github.com/kodenvibekenya/claude-fix-and-test-lab/actions/workflows/mastery.yml/badge.svg)](https://github.com/kodenvibekenya/claude-fix-and-test-lab/actions/workflows/mastery.yml)
+
+Open [MASTERY.md](MASTERY.md), then run:
+
+```sh
+npm test
+```
+
+The untouched challenge is expected to start red. Keep the failures visible while you work; make the implementation satisfy the checks instead of deleting, skipping, or weakening them.
+
+A project is complete only when the automated checks, real-use/manual checks, and all three explain-back prompts pass. The [free KODE Ń VIBE mastery guide](https://kodenvibe.tech/notes/mastery/) explains why a green check alone is not enough.
+<!-- mastery-kit:end -->
